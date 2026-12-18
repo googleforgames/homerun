@@ -5,6 +5,19 @@ Google Cloud GenAI game demo "Home Run: Gemini Coach Edition" HTML frontend.
 The client is a javascript Pixi.js project, and in order to run it locally,
 you will need `npm` installed, then follow these steps:
 
+## Overview
+
+This repository contains the open-source web game client (a browser-based 2D
+JavaScript frontend) and SmartNPC backend integration for the Google Cloud
+generative-AI gaming demo "Home Run: Gemini Coach Edition", illustrating
+real-time, low-latency in-game NPC and coaching inference on GKE. The game
+client communicates with the SmartNPC backend over REST and WebSockets
+(`APIURL` and `WSURL`, authenticated with `APIKEY`) and supports two deployment
+options: self-hosted Gemma 3 on GKE (for example, `google/gemma-3-27b-it` served
+via vLLM on the same cluster as the demo application) or a standalone
+Gemini-backed GKE deployment. Note: this is demonstration-only reference code
+and is not intended for production use as-is.
+
 ## Before you begin
 
 Enable required services.
